@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travel World</title>
+
+    <!-- CSS -->
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eef2f7;
+        }
+
+        header{
+            background-color: #0ea5e9;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container{
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h2{
+            color: #0284c7;
+        }
+
+        p{
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        img{
+            width: 350px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        a{
+            color: #2563eb;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        a:hover{
+            color: red;
+        }
+
+        button{
+            padding: 10px 20px;
+            background-color: #0ea5e9;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #0369a1;
+        }
+
+        footer{
+            background-color: #0ea5e9;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to Travel World</h1>
+</header>
+
+<div class="container">
+
+    <!-- HTML elements -->
+    <h2>About Tourism</h2>
+    <p>
+        Tourism helps people explore new places, cultures, and traditions.
+        It also supports the economy and creates jobs. Many people love
+        traveling to mountains, beaches, and historical places.
+    </p>
+
+    <h2>Famous Destination</h2>
+    <img src="https://via.placeholder.com/350" alt="Travel Image">
+
+    <h2>Learn More</h2>
+    <p>
+        Click here to visit 
+        <a href="https://www.incredibleindia.org" target="_blank">
+            Incredible India
+        </a> website for more travel information.
+    </p>
+
+    <h2>Click Interaction</h2>
+    <button onclick="travelMsg()">Click for Travel Tip</button>
+
+</div>
+
+<footer>
+    <p>Created by spandana | Web Development Task</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+    function travelMsg(){
+        alert("Always carry your ID and enjoy your journey! ✈️");
+    }
+</script>
+
+</body>
+</html>
